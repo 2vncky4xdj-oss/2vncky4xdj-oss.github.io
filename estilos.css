@@ -1,0 +1,20 @@
+body{
+text-align:center;
+}
+
+
+/* colores de los títulos */
+h1{
+ color: rgb(255, 99, 71);
+}
+
+h2 {color:rgb(60,140,230);
+}
+
+ h3{
+color: rgb(60,140,230); }
+
+th{
+    color:rgb(120,180,80)
+}
+
